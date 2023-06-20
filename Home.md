@@ -1,5 +1,3 @@
-# Welcome to the Train Game Wiki
-
 ## About the Train Game App
 This Wiki contains detailed technical information about the Train Game app, a game where you get to visit random places by travelling by train. This app was created by Team Goofy, a group of four software engineering students from the Amsterdam University of Applied Sciences. We are passionate about coding and travelling, and we wanted to share our experience of playing the train game with others.
 
