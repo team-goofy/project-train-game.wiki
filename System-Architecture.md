@@ -1,5 +1,5 @@
 ## Diagram
-insert here
+<img src="https://github.com/team-goofy/project-train-game/blob/main/docs/system_architecture_diagram.png" alt="System architecture diagram" width="100%">
 
 We have chosen a four-tier architecture because this suited our implementation and use case very well. Initially, we planned to use a three-tier architecture, but this was not possible with the application that we are building, this will be explained in the [Authentication Layer](https://github.com/team-goofy/project-train-game/wiki/System-Architecture#authentication-layer). Because we are using Angular in the client side, Spring Boot in the server side, Firestore and Cloud Storage services as the database/storage, and the Google/Firebase Authentication service as the Authentication manager, because of this clear separation, we can split our application into the following layers: 
 
