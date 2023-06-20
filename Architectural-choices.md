@@ -14,5 +14,6 @@ One of the benefits of feature modules is that you can import other modules into
 <img align="left" src="https://github.com/team-goofy/project-train-game/blob/main/docs/architectural_choices_2.png" alt="Architectural Choice 2" >
 <a/> 
 Another huge benefit that our feature module architecture offers is managing the size of the root module. In Angular, the root module is the starting point of the application, this module is loaded when the application is initially started. By default, Angular modules are eagerly loaded. This means that as soon as the application loads, so do all the NgModules, whether they are immediately necessary or not. Resulting in larger initial bundle size.
-
+<br>
+<br>
 With our feature module architecture, we are able to lazy load modules within our application. Lazy loading helps keep initial bundle sizes smaller, by loading modules only when necessary, which in turn helps decrease load times The positive impact of our architecture implementation can be seen in the initial bundle sizes, with lazy loading our application has a 25% size decrease (6.40 MB v.s. 4.83 MB)
